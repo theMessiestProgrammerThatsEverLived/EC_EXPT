@@ -1,9 +1,7 @@
-<img width="622" height="673" alt="image" src="https://github.com/user-attachments/assets/b33c0934-b8a2-4c54-ab68-48948b95dd11" />
-<img width="626" height="270" alt="image" src="https://github.com/user-attachments/assets/fd3b8712-3a3d-47ac-9e77-35d206eaea16" />
-<img width="620" height="727" alt="image" src="https://github.com/user-attachments/assets/3b2f8d49-0648-432d-9c37-2450ccab4f7d" />
-<img width="598" height="737" alt="image" src="https://github.com/user-attachments/assets/f9fb759e-6fc0-4898-bebb-9425167818d9" />
-<img width="610" height="705" alt="image" src="https://github.com/user-attachments/assets/57d61277-f756-40b8-bb07-26816646e588" />
-
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-15 at 08 22 23 (1)" src="https://github.com/user-attachments/assets/ee4bc7c5-8ce3-4055-9532-d7619bba868f" />
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-15 at 08 22 23" src="https://github.com/user-attachments/assets/2976022f-0ebf-4e2a-9f65-1152d75e931c" />
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-15 at 08 22 24 (1)" src="https://github.com/user-attachments/assets/666e24f6-e55c-47af-b128-7238f44bf5e3" />
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-15 at 08 22 24" src="https://github.com/user-attachments/assets/10bb87f1-2fb8-483e-aff2-cc2e143dc9a9" />
 
 ## Kicad circuit diagram
 
