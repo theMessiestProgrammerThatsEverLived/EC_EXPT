@@ -1,22 +1,10 @@
-<img width="628" height="492" alt="image" src="https://github.com/user-attachments/assets/d16307ed-a427-4d58-9083-70bb0062ebc2" />
-<img width="473" height="432" alt="image" src="https://github.com/user-attachments/assets/f530bbd1-509c-42cb-a8a3-c9f9f2acb440" />
-<img width="540" height="723" alt="image" src="https://github.com/user-attachments/assets/e03fef82-1ee4-48af-b84b-ae828f1f2ce8" />
-<img width="428" height="166" alt="image" src="https://github.com/user-attachments/assets/0ac47d81-7c2f-48f1-9482-4e793bff2821" />
-<img width="506" height="671" alt="image" src="https://github.com/user-attachments/assets/4c3ad606-358d-4f6b-9f91-966c7d10dfd3" />
-<img width="411" height="268" alt="image" src="https://github.com/user-attachments/assets/cc10ddc8-d13d-46ab-aefe-e669159ce870" />
-<img width="540" height="452" alt="image" src="https://github.com/user-attachments/assets/187d546a-1610-41f3-be80-9257edb8c72e" />
-
-
-
-
-
-
-
-
-<img width="677" height="352" alt="image" src="https://github.com/user-attachments/assets/1fec952e-1ede-4ce1-bb85-54d3dd5c302d" />
-<img width="713" height="643" alt="image" src="https://github.com/user-attachments/assets/c03a81c1-cdcb-439d-9abe-8af27b62247c" />
-<img width="543" height="467" alt="image" src="https://github.com/user-attachments/assets/f5df131e-fe94-4eab-b565-e7d48eb05fad" />
-<img width="707" height="473" alt="image" src="https://github.com/user-attachments/assets/cd04ef29-8f94-4be4-900f-29fd43d1932d" />
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-15 at 08 19 03 (1)" src="https://github.com/user-attachments/assets/0985303f-3ff8-4182-93a8-8a43a52b1fa7" />
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-15 at 08 19 03" src="https://github.com/user-attachments/assets/6321220d-c5ea-4bbf-b998-12bad2c2efb1" />
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-15 at 08 19 04 (1)" src="https://github.com/user-attachments/assets/ec646474-3253-454a-a693-099a2d1d9f5a" />
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-15 at 08 19 04" src="https://github.com/user-attachments/assets/195dc014-a082-4630-8b32-18796b767c7f" />
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-15 at 08 19 55" src="https://github.com/user-attachments/assets/a17780b5-6e48-401c-9784-1146a734fbcf" />
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-15 at 08 19 56" src="https://github.com/user-attachments/assets/221c0596-a6d4-4743-acb6-c8018a07d6b5" />
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-15 at 08 19 57" src="https://github.com/user-attachments/assets/049e8663-47f6-47d6-a78d-e8a24cecaa6f" />
 
 
 ## LT spice circuit diagram
