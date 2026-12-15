@@ -1,9 +1,7 @@
-<img width="605" height="726" alt="image" src="https://github.com/user-attachments/assets/af5038fb-cfb3-40ad-a4af-ec6a4d8cc8ec" />
-<img width="592" height="241" alt="image" src="https://github.com/user-attachments/assets/9aeab8d5-d13c-43bd-b2ce-e8fe4da72fa5" />
-
-<img width="677" height="726" alt="image" src="https://github.com/user-attachments/assets/57a6b9d3-4860-4b8f-9bb2-02d9e68e3642" />
-<img width="612" height="143" alt="image" src="https://github.com/user-attachments/assets/aaee80f4-8cd4-4efc-9854-71763bcd4bfc" />
-
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-15 at 08 19 58 (1)" src="https://github.com/user-attachments/assets/1fdf96f9-0d88-4839-8d04-f1f5f5163d04" />
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-15 at 08 19 58 (2)" src="https://github.com/user-attachments/assets/88bb73b9-508f-43d7-9e6f-b645ffe66138" />
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-15 at 08 19 58" src="https://github.com/user-attachments/assets/72604d0a-d854-4f72-836f-146fd1e3765b" />
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-15 at 08 19 59" src="https://github.com/user-attachments/assets/61c7dfe8-cded-42a1-a561-fb6fb384161c" />
 
 ## LT spice circuit diagram
 
